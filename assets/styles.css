@@ -564,3 +564,10 @@ a:hover,.choice:hover .go{color:#fff}
   .chooser::before{background-size:300% 100%;-webkit-mask-size:1100px auto;mask-size:1100px auto;-webkit-mask-position:-600px 200px;mask-position:-600px 200px}
   .hero::before,.guide-hero::before{background-size:1100px auto;background-position:-640px 140px}
 }
+
+
+/* v3: contact lists without emoji; setup fee first and same size as monthly */
+.contact-points li{display:block;gap:0}
+.contact-points li + li{margin:0}
+.price-prefix{display:block;font-size:1rem;font-weight:600;letter-spacing:0;color:var(--slate);margin:0 0 6px}
+.price.price-monthly{margin:10px 0 20px}
