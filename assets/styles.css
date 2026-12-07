@@ -571,3 +571,17 @@ a:hover,.choice:hover .go{color:#fff}
 .contact-points li + li{margin:0}
 .price-prefix{display:block;font-size:1rem;font-weight:600;letter-spacing:0;color:var(--slate);margin:0 0 6px}
 .price.price-monthly{margin:10px 0 20px}
+
+/* v3: every CTA on a 3-up plan card (Get in touch, Book a free call) is solid mint */
+.pricing-3 .plan .btn,
+.pricing-3 .plan .btn-outline,
+.pricing-3 .plan .btn:hover,
+.pricing-3 .plan .btn-outline:hover{
+  background:var(--mint);color:#04120F;border-color:transparent;
+  box-shadow:0 0 0 1px rgba(61,219,180,.55),0 8px 30px -6px rgba(61,219,180,.55)
+}
+.pricing-3 .plan .btn:hover,
+.pricing-3 .plan .btn-outline:hover{
+  background:#63EBC6;color:#04120F;
+  box-shadow:0 0 0 1px rgba(99,235,198,.9),0 10px 40px -4px rgba(61,219,180,.75)
+}
