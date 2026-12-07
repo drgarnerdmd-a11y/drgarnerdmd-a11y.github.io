@@ -190,9 +190,12 @@
           <option>Morning (8–11am)</option><option>Midday (11am–1pm)</option><option>Afternoon (1–5pm)</option><option>Evening (5–7pm)</option>
         </select></div>
       <div class="field"><label for="message">Short message <span class="opt">(optional)</span></label><textarea id="message" name="message" maxlength="1000" placeholder="e.g. I want more calls from Google" style="min-height:90px"></textarea></div>
+      <input type="hidden" name="sms_consent" value="no">
+      <label class="consent sms-consent" for="sms-consent"><input type="checkbox" id="sms-consent" value="yes">
+        <span>Yes, I agree to receive text messages from Bridgepoint Solutions LLC about my request, my free AI visibility check, and occasional service updates. Message frequency varies. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out. Consent is not a condition of purchase. Mobile numbers and SMS consent are never shared with or sold to third parties for marketing. <a href="/privacy.html">Privacy Policy</a> and <a href="/sms-terms.html">SMS Terms</a>.</span></label>
       <button class="btn btn-primary" type="submit" style="width:100%">Request a callback</button>
       <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-      <p class="form-small">By submitting, you agree Bridgepoint Solutions may call, text or email you about this request. We never sell your info. <a href="/privacy.html">Privacy Policy</a>.</p>
+      <p class="form-small">By submitting, you agree Bridgepoint Solutions may call or email you about this request. We never sell your info. <a href="/privacy.html">Privacy Policy</a>.</p>
     </form>
     <div class="card callback-thanks" id="thank-you" hidden tabindex="-1">
       <h3>Thanks, your request was sent.</h3>

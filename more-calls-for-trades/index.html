@@ -359,8 +359,9 @@
       </div>
       <div class="field"><label for="message">Anything we should know? <span class="opt">(optional)</span></label><textarea id="message" name="message" placeholder="e.g. we miss a lot of calls in the afternoon"></textarea></div>
 
-      <label class="consent"><input type="checkbox" name="ok_to_text" value="yes">
-        <span>Optional: it's OK for Bridgepoint Solutions to text me at the number above about this request. Not required to get in touch. Msg &amp; data rates may apply. Reply STOP to opt out. See <a href="/sms-terms.html">SMS terms</a> and <a href="/privacy.html">Privacy Policy</a>.</span></label>
+      <input type="hidden" name="sms_consent" value="no">
+      <label class="consent sms-consent" for="sms-consent"><input type="checkbox" id="sms-consent" value="yes">
+        <span>Yes, I agree to receive text messages from Bridgepoint Solutions LLC about my request, my free AI visibility check, and occasional service updates. Message frequency varies. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out. Consent is not a condition of purchase. Mobile numbers and SMS consent are never shared with or sold to third parties for marketing. <a href="/privacy.html">Privacy Policy</a> and <a href="/sms-terms.html">SMS Terms</a>.</span></label>
 
       <button class="btn btn-primary" type="submit" style="width:100%">Request my free call</button>
       <p class="form-status" id="form-status" role="status" aria-live="polite"></p>

@@ -22,7 +22,7 @@
       'Service area: ' + (data.get('service_area') || ''),
       'Best time: ' + (data.get('best_time') || ''),
       'Service: ' + (data.get('service') || ''),
-      'OK to text: ' + (data.get('ok_to_text') ? 'yes' : 'no'),
+      'SMS consent: ' + (data.get('sms_consent') || 'no'),
       '', (data.get('message') || '')
     ];
     var subj = data.get('subject') || ('Inquiry from bridgeps.info: ' + (data.get('business') || ''));
@@ -42,6 +42,9 @@
         return;
       }
     }
+    var smsBox = form.querySelector('.sms-consent input[type=checkbox]');
+    var smsHidden = form.querySelector('input[type=hidden][name=sms_consent]');
+    if (smsBox && smsHidden) smsHidden.value = smsBox.checked ? 'yes' : 'no';
     var data = new FormData(form);
     if (data.get('botcheck')) return; // spam bot
     var key = data.get('access_key') || '';
